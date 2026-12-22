@@ -26,7 +26,71 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 ---
 
 ## 💻 Program
+```
+class Beans:
+    def type(self):
+        print("Vegetable")
+
+    def color(self):
+        print("Green")
+
+
+class Mango:
+    def type(self):
+        print("Fruit")
+
+    def color(self):
+        print("Yellow")
+
+
+def func(obj):
+    obj.type()
+    obj.color()
+
+
+obj1 = Beans()
+obj2 = Mango()
+
+func(obj1)
+func(obj2)
+```
 
 ## Output
+<img width="120" height="125" alt="image" src="https://github.com/user-attachments/assets/d6c11dd5-905d-4479-aa82-c1e5d2e2ae34" />
 
 ## Result
+# **Python OOP: Polymorphism with Classes**
+
+## **🎯 AIM**
+
+To create two classes, `Beans` and `Mango`, and demonstrate polymorphism using a generic function to display their type and color.
+
+## **🧠 ALGORITHM**
+
+1. Create a class named `Beans`.
+2. Define `type()` to print `"Vegetable"`.
+3. Define `color()` to print `"Green"`.
+4. Create a class named `Mango`.
+5. Define `type()` to print `"Fruit"`.
+6. Define `color()` to print `"Yellow"`.
+7. Create a generic function `func(obj)`.
+8. Call the methods using both objects.
+
+## **💻 Program**
+
+```
+class Beans:    def type(self):        print("Vegetable")    def color(self):        print("Green")class Mango:    def type(self):        print("Fruit")    def color(self):        print("Yellow")def func(obj):    obj.type()    obj.color()obj1 = Beans()obj2 = Mango()func(obj1)func(obj2)
+```
+
+## **🖥️ Output**
+
+```
+Vegetable
+Green
+Fruit
+Yellow
+```
+
+## **✅ Result**
+
+Thus, the Python program to demonstrate polymorphism using the `Beans` and `Mango` classes was executed successfully.
